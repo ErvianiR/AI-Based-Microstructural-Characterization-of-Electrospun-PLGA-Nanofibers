@@ -1,4 +1,4 @@
-# AI-Based-Microstructural-Characterization-of-Electrospun-PLGA-Nanofibers-
+# AI-Based-Microstructural-Characterization-of-Electrospun-PLGA-Nanofibers
 Deep learning-based SEM image segmentation and microstructural characterization of electrospun PLGA nanofibers using U-net and computer vision.
 
 
@@ -36,9 +36,12 @@ Mask convention: White pixels represent fibers and black pixels represent backgr
    9. Statistical analysis and visualization.
 
    **_Dataset split:_**
-         - Training: 8 original images.
-         - Validation: 2 original images.
-         - Testing: 2 original images.
+         
+   - Training: 8 original images.
+         
+   - Validation: 2 original images.
+         
+   - Testing: 2 original images.
 
 
 **4. Preliminary Results**
@@ -74,26 +77,47 @@ These results are preliminary because the test patches originate from only two o
 **6. Project Structure**
 
 Biomaterial_Scaffold/
+
 ├── data/
+
 │   ├── raw/
+
 │   └── reference_masks/
+
 ├── scr/
+
 │   ├── config.py
+
 │   ├── 01_inspect_data.py
+
 │   ├── 02_pair_dataset.py
+
 │   ├── 03_preprocessing.py
+
 │   ├── 04_segmentation.py
+
 │   ├── 05_prepare_dataset.py
+
 │   ├── 06_unet_model.py
+
 │   ├── 07_train_model.py
+
 │   ├── 08_evaluate_model.py
+
 │   ├── 09_unet_characterization.py
+
 │   ├── 10_reference_characterization.py
+
 │   ├── 11_ai_ref_comparison.py
+
 │   ├── 12_statistical_analysis.py
+
 │   └── 13_visualization.py
+
 ├── models/
+
 ├── outputs/
+
 └── README.md
 
 
@@ -106,7 +130,7 @@ Biomaterial_Scaffold/
 5) The model has not been validated on other biomaterials or industrial quality-control applications.
 
 
-**Dataset Reference**
+**8. Dataset Reference**
 
 Hotaling, N. A., Bharti, K., Kriel, H., & Simon, C. G., Jr. (2015). Dataset for the validation and use of DiameterJ an open source nanofiber diameter measurement tool. Data in Brief, 5, 13–22.
 
