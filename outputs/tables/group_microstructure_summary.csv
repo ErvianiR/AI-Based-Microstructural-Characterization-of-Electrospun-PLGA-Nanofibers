@@ -1,0 +1,4 @@
+group;porosity_percent;porosity_percent;porosity_percent;fiber_fraction_percent;fiber_fraction_percent;fiber_fraction_percent;mean_diameter;mean_diameter;mean_diameter;median_diameter;median_diameter;median_diameter;std_diameter;std_diameter;std_diameter;global_orientation_deg;global_orientation_deg;global_orientation_deg;skeleton_length;skeleton_length;skeleton_length
+;mean;median;std;mean;median;std;mean;median;std;mean;median;std;mean;median;std;mean;median;std;mean;median;std
+Bimodal;34.8621;36.8531;6.807;65.1379;63.1469;6.807;51.8812;50.5245;8.6735;40.4239;41.3482;5.0483;38.5694;37.5006;10.9262;92.9597;93.3415;91.9237;23053.5754;22484.6227;2085.6616
+Mono;54.7674;55.1703;1.6542;45.2326;44.8297;1.6542;19.0897;18.6335;1.3868;18.6053;18;1.0053;8.1328;7.8248;1.0944;90.1245;90.1719;97.3095;36090.6749;36367.4805;3334.1706

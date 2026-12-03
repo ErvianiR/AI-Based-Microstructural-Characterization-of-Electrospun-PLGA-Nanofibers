@@ -1,0 +1,4 @@
+MAE;RMSE;MAPE_percent;Correlation;Number_of_images;Feature
+0.6634;0.6974;3.4381;1;2;mean_diameter
+0.4864;0.4906;2.6002;1;2;median_diameter
+0.1388;0.1551;1.7303;1;2;std_diameter
