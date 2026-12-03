@@ -22,6 +22,9 @@ Mask convention: White pixels represent fibers and black pixels represent backgr
 
 (https://doi.org/10.1016/j.dib.2015.07.012)
 
+The dataset is not included in this repository.
+Please obtain the original data from the published source and follow its applicable usage and redistribution terms.
+
 
 **3. Main Features**
 
@@ -80,9 +83,7 @@ Biomaterial_Scaffold/
 
 ├── data/
 
-│   ├── raw/
-
-│   └── reference_masks/
+│   ├── download_instruction.md
 
 ├── scr/
 
