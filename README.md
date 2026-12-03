@@ -1,7 +1,9 @@
 # AI-Based-Microstructural-Characterization-of-Electrospun-PLGA-Nanofibers-
 Deep learning-based SEM image segmentation and microstructural characterization of electrospun PLGA nanofibers using U-net and computer vision.
 
+
 Python | Deep-Learning | Computer-Vision | U-Net | Image Segmentation | SEM Image Analysis | Biomaterials
+
 
 
 **1. Project Overview**
@@ -34,12 +36,9 @@ Mask convention: White pixels represent fibers and black pixels represent backgr
    9. Statistical analysis and visualization.
 
    **_Dataset split:_**
-
-        Training: 8 original images.
-
-        Validation: 2 original images.
-
-        Testing: 2 original images.
+         - Training: 8 original images.
+         - Validation: 2 original images.
+         - Testing: 2 original images.
 
 
 **4. Preliminary Results**
@@ -100,15 +99,11 @@ Biomaterial_Scaffold/
 
 **7. Limitations**
 
-     1) The dataset contains only 12 original SEM images.
-     
-     2) Test performance is based on 30 patches from two original images, not an independent large-scale dataset.
-     
-     3) Diameter measurements are image-based estimates reported in pixels because physical pixel-size calibration is unavailable.
-     
-     4) Statistical agreement results are preliminary due to the limited number of test images.
-     
-     5) The model has not been validated on other biomaterials or industrial quality-control applications.
+1) The dataset contains only 12 original SEM images.
+2) Test performance is based on 30 patches from two original images, not an independent large-scale dataset.
+3) Diameter measurements are image-based estimates reported in pixels because physical pixel-size calibration is unavailable.
+4) Statistical agreement results are preliminary due to the limited number of test images.
+5) The model has not been validated on other biomaterials or industrial quality-control applications.
 
 
 **Dataset Reference**
