@@ -1,3 +1,0 @@
-source_image;mean_diameter_AI;median_diameter_AI;std_diameter_AI;global_orientation_deg_AI;total_pixels;fiber_pixels;porosity_percent;fiber_fraction_percent;mean_diameter_Reference;median_diameter_Reference;std_diameter_Reference;diameter_unit;skeleton_length;global_orientation_deg_Reference;skeleton_pixels;group
-Mono_m06.tif;17.88813287;17.39393442;7.317745495;95.90750568;1228800;539838;56.06787109;43.93212891;18.33633859;17.94427191;7.387495777;pixels;36206.00849;1.329372028;31170;Mono
-Mono_m09.tif;18.9456508;19.37660059;8.054160036;172.1183291;1228800;551754;55.09814453;44.90185547;19.82421834;19.79898987;8.262068696;pixels;34262.32812;178.6040897;29421;Mono
